@@ -1,0 +1,258 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #eee3d0;
+}
+
+/* Մեկնարկային էջ */
+.intro-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+
+  background-image:
+    linear-gradient(rgba(40, 25, 15, 0.3), rgba(40, 25, 15, 0.4)),
+    url("./armenian-history-bg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.intro-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 35px 28px;
+  text-align: center;
+
+  background: rgba(247, 237, 218, 0.91);
+  border: 2px solid #a77c4d;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.35);
+}
+
+.intro-symbol {
+  font-size: 55px;
+  color: #75451f;
+}
+
+.intro-card h1 {
+  color: #56351f;
+  font-size: 32px;
+  letter-spacing: 2px;
+  margin: 12px 0;
+}
+
+.intro-subtitle {
+  color: #805b3b;
+  font-size: 15px;
+}
+
+.intro-line {
+  width: 100px;
+  height: 2px;
+  background: #a47a4d;
+  margin: 25px auto;
+}
+
+.intro-card h2 {
+  color: #5c3924;
+  font-size: 23px;
+}
+
+.intro-description {
+  color: #795c43;
+  line-height: 1.7;
+  margin-top: 12px;
+}
+
+.intro-start-button {
+  margin-top: 25px;
+  padding: 15px 38px;
+  background: #684326;
+  color: #fff1d9;
+  border: 1px solid #a77c4d;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.intro-start-button:hover {
+  background: #95663c;
+  transform: translateY(-3px);
+}
+
+.intro-info {
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+  margin-top: 30px;
+  color: #765236;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Հարցերի էջ */
+
+.questions-list {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  background: #eee3d0;
+}
+
+.question-card {
+  width: 600px;
+  max-width: 100%;
+  padding: 30px;
+  background: #f8f0e3;
+  color: #573b27;
+  border: 2px solid #a77c4d;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(70, 43, 23, 0.15);
+}
+
+.question-card h2 {
+  color: #56351f;
+  margin: 25px 0;
+  font-size: 23px;
+}
+
+.question-card h3 {
+  color: #805b3b;
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.answers button {
+  padding: 15px;
+  background: #e8d8c0;
+  color: #56351f;
+  border: 1px solid #b99a76;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 17px;
+  transition: 0.2s;
+}
+
+.answers button:hover:not(:disabled) {
+  background: #d4b994;
+}
+
+.answers button:disabled {
+  cursor: default;
+}
+
+.answers button.wrong {
+  background: #b94b3e;
+  color: white;
+  border-color: #96382e;
+}
+
+.answers button.correct {
+  background: #63804e;
+  color: white;
+  border-color: #4c663b;
+}
+
+.hajord {
+  padding: 13px 30px;
+  background: #684326;
+  color: #fff1d9;
+  border: 1px solid #a77c4d;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hajord:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Խաղի ավարտ */
+
+.finish-card {
+  padding: 35px;
+}
+
+.finish-card h2 {
+  color: #56351f;
+}
+
+.restart-btn {
+  padding: 14px 30px;
+  background: #684326;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Հեռախոսներ */
+
+@media (max-width: 600px) {
+  .intro-page {
+    padding: 15px;
+  }
+
+  .intro-card {
+    max-width: 390px;
+    padding: 28px 18px;
+  }
+
+  .intro-card h1 {
+    font-size: 25px;
+  }
+
+  .intro-card h2 {
+    font-size: 19px;
+  }
+
+  .intro-info {
+    font-size: 12px;
+  }
+
+  .questions-list {
+    padding: 15px;
+  }
+
+  .question-card {
+    padding: 22px 15px;
+  }
+
+  .question-card h2 {
+    font-size: 19px;
+  }
+
+  .answers button {
+    font-size: 15px;
+    padding: 13px;
+  }
+}
+
+.author-name {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #805b3b;
+  font-style: italic;
+  text-align: center;
+}
